@@ -1,0 +1,8 @@
+Flask==3.0.3
+Flask-SocketIO==5.3.6
+Flask-Cors==4.0.0
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+protobuf==4.25.9
+mediapipe==0.10.21
+eventlet==0.35.2
